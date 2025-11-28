@@ -1,0 +1,8 @@
+C:\Users\5m\Desktop\kostkikonsolowa\kostkikonsolowa\obj\Debug\kostkikonsolowa.csproj.AssemblyReference.cache
+C:\Users\5m\Desktop\kostkikonsolowa\kostkikonsolowa\obj\Debug\kostkikonsolowa.csproj.CoreCompileInputs.cache
+C:\Users\5m\Desktop\kostkikonsolowa\kostkikonsolowa\bin\Debug\kostkikonsolowa.exe.config
+C:\Users\5m\Desktop\kostkikonsolowa\kostkikonsolowa\bin\Debug\kostkikonsolowa.exe
+C:\Users\5m\Desktop\kostkikonsolowa\kostkikonsolowa\bin\Debug\kostkikonsolowa.pdb
+C:\Users\5m\Desktop\kostkikonsolowa\kostkikonsolowa\obj\Debug\kostkikonsolowa.exe
+C:\Users\5m\Desktop\kostkikonsolowa\kostkikonsolowa\obj\Debug\kostkikonsolowa.pdb
+C:\Users\5m\Desktop\kostkikonsolowa\kostkikonsolowa\obj\Debug\kostkikonsolowa.exe.config
